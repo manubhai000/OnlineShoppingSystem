@@ -1,0 +1,41 @@
+Order Details:
+Cap x 2
+Skirt x 1
+Total Paid: Rs. 3150.0
+-------------------------
+Order Details:
+Cap x 2
+Jacket x 1
+Total Paid: Rs. 4340.0
+-------------------------
+Order Details:
+Cap x 2
+T-Shirt x 3
+Total Paid: Rs. 4935.0
+-------------------------
+Order Details:
+Cap x 2
+Pant x 2
+Skirt x 1
+Hoodie x 2
+Total Paid: Rs. 11520.0
+-------------------------
+Order Details:
+Cap x 24
+Skirt x 1
+Hoodie x 11
+T-Shirt x 11
+Total Paid: Rs. 50503.5
+-------------------------
+Order Details:
+Skirt x 2
+Total Paid: Rs. 3140.0
+-------------------------
+Order Details:
+Cap x 1
+Total Paid: Rs. 820.0
+-------------------------
+Order Details:
+Cap x 2
+Total Paid: Rs. 1540.0
+-------------------------
